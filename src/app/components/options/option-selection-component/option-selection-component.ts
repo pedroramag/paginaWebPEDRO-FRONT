@@ -36,6 +36,10 @@ export class OptionSelectionComponent {
     this.router.navigate(['estudios']);
   }
 
+  public navegateCERTIFICATIONS(): void {
+    this.router.navigate(['certifications']);
+  }
+
   public navegatePROYECTOS(): void {
     this.router.navigate(['proyectos']);
   }
