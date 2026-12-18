@@ -20,10 +20,10 @@
                 SOFTWARE ENGINEER
             </button>
 
-            <button class="viewButton viewButtonSECURITYRESILIENCE"
-                [class.active]="vistaSeleccionada === 'SECURITY & RESILIENCE'"
-                (click)="seleccionarVista('SECURITY & RESILIENCE')">
-                SECURITY & RESILIENCE
+            <button class="viewButton viewButtonCYBERSECURITY"
+                [class.active]="vistaSeleccionada === 'CYBERSECURITY'"
+                (click)="seleccionarVista('CYBERSECURITY')">
+                CYBERSECURITY
             </button>
 
             <button class="viewButton viewButtonNETWORKENGINEER"
@@ -93,7 +93,7 @@
 
                 <!-- FRONT -->
                 <div class="companie-front">
-                    <div class="scope">SECURITY & RESILIENCE</div>
+                    <div class="scope">CYBERSECURITY</div>
                     <p>
                         <img src="assets/logosCompanies/Abanca_logo.png" alt="">
                     </p>
@@ -233,8 +233,8 @@
         </div>
         }
 
-        <!-- SECURITY & RESILIENCE -->
-        @if (vistaSeleccionada === 'SECURITY & RESILIENCE') {
+        <!-- CYBERSECURITY -->
+        @if (vistaSeleccionada === 'CYBERSECURITY') {
         <!-- ABANCA -->
         <div class="companie companie-ABANCA">
 
@@ -242,7 +242,7 @@
 
                 <!-- FRONT -->
                 <div class="companie-front">
-                    <div class="scope">SECURITY & RESILIENCE</div>
+                    <div class="scope">CYBERSECURITY</div>
                     <p>
                         <img src="assets/logosCompanies/Abanca_logo.png" alt="">
                     </p>

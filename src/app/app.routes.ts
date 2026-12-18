@@ -10,12 +10,14 @@ import { HomeAboutMe } from './components/aboutMe/pages/home-about-me/home-about
 import { CalculadoraHipoteca } from './components/aplications/pages/management/calculadora-hipoteca/calculadora-hipoteca';
 import { CalculadoraHipotecaInversion } from './components/aplications/pages/inversion/calculadora-hipoteca-inversion/calculadora-hipoteca-inversion';
 import { CalculadoraInteresCompuesto } from './components/aplications/pages/inversion/calculadora-interes-compuesto/calculadora-interes-compuesto';
+import { HomeCertifications } from './components/certifications/pages/home-certifications/home-certifications';
 
 export const routes: Routes = [
     {path: '', component: Home},
     {path: 'sobreMi', component: HomeAboutMe},
     {path: 'experienciaLaboral', component: HomeExperience},
     {path: 'estudios', component: HomeStudies},
+    {path: 'certifications', component: HomeCertifications},
     {path: 'proyectos', component: HomeProjects},
     {path: 'aplicaciones', component: HomeAplications},
     {path: 'sobreMiWeb', component: HomeAboutMyWeb},
