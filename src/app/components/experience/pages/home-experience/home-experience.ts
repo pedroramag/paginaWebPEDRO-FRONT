@@ -10,9 +10,9 @@ import { LinkedinComponent } from '../../../options/linkedin-component/linkedin-
 })
 export class HomeExperience {
 
-  vistaSeleccionada: 'TODO' | 'SOFTWARE ENGINNER' | 'CYBERSECURITY' | 'NETWORK ENGINEER' = 'TODO';
+  vistaSeleccionada: 'TODO' | 'SOFTWARE ENGINEER' | 'CYBERSECURITY' | 'NETWORK ENGINEER' = 'TODO';
 
-  seleccionarVista(vista: 'TODO' | 'SOFTWARE ENGINNER' | 'CYBERSECURITY' | 'NETWORK ENGINEER'): void {
+  seleccionarVista(vista: 'TODO' | 'SOFTWARE ENGINEER' | 'CYBERSECURITY' | 'NETWORK ENGINEER'): void {
     this.vistaSeleccionada = vista;
   }
 

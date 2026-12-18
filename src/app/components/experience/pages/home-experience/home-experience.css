@@ -96,7 +96,7 @@
         inset 0 0 12px rgba(255, 255, 255, 0.06);
 }
 
-.viewButtonSOFTWAREENGINNER.active {
+.viewButtonSOFTWAREENGINEER.active {
     color: #ffffff;
 
     background: rgba(0, 255, 153, 0.2);
@@ -260,7 +260,7 @@
 
 /* ÁMBITO */
 .scope {
-    +display: inline-flex;
+    display: inline-flex;
     align-items: center;
     gap: 8px;
 
