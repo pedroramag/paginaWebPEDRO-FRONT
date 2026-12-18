@@ -1,0 +1,52 @@
+<!-- HEAD -->
+<app-option-selection-component />
+
+<main class="container">
+    <section class="certifications" aria-label="Certificaciones">
+        <div class="containerViews" aria-label="Filtrar certificaciones">
+            <button class="viewButton"
+                [class.active]="vistaSeleccionada === 'TODO'"
+                (click)="seleccionarVista('TODO')">
+                TODO
+            </button>
+
+            <button class="viewButton viewButtonIA"
+                [class.active]="vistaSeleccionada === 'IA'"
+                (click)="seleccionarVista('IA')">
+                IA
+            </button>
+
+            <button class="viewButton viewButtonCYBERSECURITY"
+                [class.active]="vistaSeleccionada === 'CYBERSECURITY'"
+                (click)="seleccionarVista('CYBERSECURITY')">
+                CYBERSECURITY
+            </button>
+        </div>
+
+        <div class="informationClic">
+            {{ vistaSeleccionada === 'TODO' ? 'TODAS LAS CERTIFICACIONES' : 'CERTIFICACIONES DE ' + vistaSeleccionada }}
+        </div>
+
+        @if (vistaSeleccionada === 'TODO' || vistaSeleccionada === 'IA') {
+        
+        <article class="certification-card">
+            <span class="scope">IA</span>
+            <img src="assets/logosCertifications/GenerativeAIFoundations-PedroRama.png" alt="AI Generative">
+            <h2>Generative AI Foundations - <span class="schoolCertification">PEARSON</span></h2>
+            <a class="download-button"
+                href="assets/logosCertifications/AI-generative-logo.png"
+                download="AI-generative-logo.png">
+                DESCARGAR CERTIFICADO
+            </a>
+        </article>
+        
+        }
+
+        @if (vistaSeleccionada === 'CYBERSECURITY') {
+        <div class="empty-state">
+            <span class="scope">CYBERSECURITY</span>
+            <p>Próximamente, nuevas certificaciones.</p>
+        </div>
+        }
+    </section>
+</main>
